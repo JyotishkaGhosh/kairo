@@ -1,15 +1,15 @@
 {
   "seed": 42,
   "history_start": "2025-03-28",
-  "current_date": "2026-11-28",
+  "current_date": "2026-11-29",
   "next_id": {
     "sales_reps": 30,
-    "accounts": 4708,
-    "contacts": 6303,
-    "leads": 5815,
+    "accounts": 4711,
+    "contacts": 6306,
+    "leads": 5818,
     "deals": 1520,
     "deal_stage_history": 7371,
-    "activities": 65018
+    "activities": 65023
   },
   "pending_hires": [
     {
