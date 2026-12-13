@@ -1,29 +1,16 @@
 [
   {
-    "deal_id": 1296,
-    "deal_name": "Parker, Khan and Quinn - Enterprise",
-    "generated_on": "2026-12-11",
-    "model": "gemini-3.5-flash-lite",
-    "material_key": "8253893b63254de1",
-    "situation": "This deal is in Negotiation for $227,700, and the model's win probability is 95%.",
-    "why": "Being in the Negotiation stage raises the win probability and 9 buyer responses in the last 30 days (last one 0 days ago), 8 meetings held raises it.",
-    "action": "Push to close this month: there is a 62% chance to be won within 30 days.",
-    "rep_vs_model": "rep says 90%, model says 95%",
-    "input_tokens": 1118,
-    "output_tokens": 100
-  },
-  {
     "deal_id": 1398,
     "deal_name": "Grimes-Hill - Enterprise",
-    "generated_on": "2026-12-11",
+    "generated_on": "2026-12-12",
     "model": "gemini-3.5-flash-lite",
-    "material_key": "9a6071566dc0a721",
-    "situation": "This deal is in Demo for $342,700, and the model's win probability is 60%.",
-    "why": "14 buyer responses in the last 30 days (last one 3 days ago), 7 meetings held raises the win probability and an enterprise deal worth $342,700 lowers it, but the deal has been stuck in Demo for 32 days.",
-    "action": "Unstick the deal because it has been stuck in Demo for 32 days; agree a concrete next step or bring in a senior sponsor.",
-    "rep_vs_model": "rep says 40%, model says 60%",
-    "input_tokens": 1145,
-    "output_tokens": 135
+    "material_key": "c96bef9550ac46cc",
+    "situation": "This deal is in Demo for $342,700, and the model's win probability is 57%.",
+    "why": "14 buyer responses in the last 30 days (last one 4 days ago), 7 meetings held raises the win probability and 17 activities in the last 30 days (last one 1 day ago) lowers it, but the deal has been stuck in Demo for 33 days.",
+    "action": "Unstick the deal by agreeing a concrete next step or bringing in a senior sponsor because it has been stuck in Demo for 33 days.",
+    "rep_vs_model": "rep says 40%, model says 57%",
+    "input_tokens": 1151,
+    "output_tokens": 142
   },
   {
     "deal_id": 987,
@@ -34,9 +21,22 @@
     "situation": "This deal is in Negotiation for $227,000, and the model's win probability is 74%.",
     "why": "Being in the Negotiation stage raises the win probability and 8 buyer responses in the last 30 days (last one 1 day ago), 16 meetings held raises it, but the close date has slipped 2 times.",
     "action": "Agree a close plan with the buyer: close date moved 2 times; agree the remaining steps and dates in writing.",
-    "rep_vs_model": "rep says 85%, model says 74%",
+    "rep_vs_model": "rep says 85%, model says 73%",
     "input_tokens": 1121,
     "output_tokens": 120
+  },
+  {
+    "deal_id": 1296,
+    "deal_name": "Parker, Khan and Quinn - Enterprise",
+    "generated_on": "2026-12-12",
+    "model": "gemini-3.5-flash-lite",
+    "material_key": "621866afd68f5936",
+    "situation": "This deal is in Negotiation for $227,700, and the model's win probability is 94%.",
+    "why": "Being in the Negotiation stage raises the win probability and 9 buyer responses in the last 30 days (last one 1 day ago), 8 meetings held raises it.",
+    "action": "Keep momentum on track; book the next meeting.",
+    "rep_vs_model": "rep says 90%, model says 94%",
+    "input_tokens": 1110,
+    "output_tokens": 95
   },
   {
     "deal_id": 1234,
@@ -47,7 +47,7 @@
     "situation": "This deal is in Negotiation for $170,600, and the model's win probability is 73%.",
     "why": "Being in the Negotiation stage raises the win probability and the close date moved 2 times, expected to close in 10 days lowers it, but the close date has slipped 2 times and the rep's forecast is 17 points above the model.",
     "action": "Agree a close plan with the buyer: the close date moved 2 times; agree the remaining steps and dates in writing.",
-    "rep_vs_model": "rep says 90%, model says 73%",
+    "rep_vs_model": "rep says 90%, model says 71%",
     "input_tokens": 1118,
     "output_tokens": 119
   },
@@ -60,35 +60,22 @@
     "situation": "This deal is in Negotiation for $162,600, and the model's win probability is 64%.",
     "why": "Being in the Negotiation stage raises the win probability and 7 buyer responses in the last 30 days (last one 0 days ago), 9 meetings held raises it, but the close date has passed.",
     "action": "Reset the overdue close date: the expected close date has passed; agree a realistic new date with the buyer.",
-    "rep_vs_model": "rep says 85%, model says 64%",
+    "rep_vs_model": "rep says 85%, model says 63%",
     "input_tokens": 1123,
     "output_tokens": 114
   },
   {
     "deal_id": 1303,
     "deal_name": "Garrison, Donovan and Steele - Enterprise",
-    "generated_on": "2026-12-11",
+    "generated_on": "2026-12-12",
     "model": "gemini-3.5-flash-lite",
-    "material_key": "87fd6f84d23cf6e7",
-    "situation": "This deal is in Proposal for $170,600, and the model's win probability is 86%.",
-    "why": "Being in the Proposal stage raises the win probability and 7 buyer responses in the last 30 days (last one 2 days ago), 3 meetings held raises it.",
+    "material_key": "d5930c3377ee6e8d",
+    "situation": "This deal is in Proposal for $170,600, and the model's win probability is 83%.",
+    "why": "Being in the Proposal stage raises the win probability and 7 buyer responses in the last 30 days (last one 3 days ago), 3 meetings held raises it.",
     "action": "Keep momentum on track; book the next meeting.",
-    "rep_vs_model": "rep says 65%, model says 86%",
+    "rep_vs_model": "rep says 65%, model says 83%",
     "input_tokens": 1112,
     "output_tokens": 95
-  },
-  {
-    "deal_id": 1264,
-    "deal_name": "Chambers-Austin - Enterprise",
-    "generated_on": "2026-12-11",
-    "model": "gemini-3.5-flash-lite",
-    "material_key": "1b799bde58e67019",
-    "situation": "This deal is in Demo for $267,700, and the model's win probability is 38%.",
-    "why": "10 buyer responses in the last 30 days (last one 0 days ago), 9 meetings held raises the win probability and 15 activities in the last 30 days (last one 0 days ago) lowers it, but the deal is stuck in Demo for 51 days.",
-    "action": "Unstick the deal by addressing that it has been stuck in Demo for 51 days, and agree a concrete next step or bring in a senior sponsor.",
-    "rep_vs_model": "rep says 45%, model says 38%",
-    "input_tokens": 1149,
-    "output_tokens": 136
   },
   {
     "deal_id": 1438,
@@ -99,22 +86,22 @@
     "situation": "This deal is in Demo for $259,300, and the model's win probability is 53%.",
     "why": "4 buyer responses in the last 30 days, last one 1 day ago, 1 meeting held raises the win probability and the owner has won 30 of 60 closed deals raises it.",
     "action": "Keep momentum: on track; book the next meeting.",
-    "rep_vs_model": "rep says 50%, model says 53%",
+    "rep_vs_model": "rep says 50%, model says 52%",
     "input_tokens": 1117,
     "output_tokens": 103
   },
   {
-    "deal_id": 1327,
-    "deal_name": "Rodriguez and Sons - Enterprise",
+    "deal_id": 1264,
+    "deal_name": "Chambers-Austin - Enterprise",
     "generated_on": "2026-12-11",
     "model": "gemini-3.5-flash-lite",
-    "material_key": "55e6a59f3ecfe032",
-    "situation": "This deal is in Proposal for $217,500, and the model's win probability is 47%.",
-    "why": "Being in the Proposal stage raises the win probability and 7 buyer responses in the last 30 days, last one 3 days ago, and 4 meetings held raises it.",
-    "action": "Strengthen the deal since the rep is 18 points above the model: confirm the champion, budget and decision process.",
-    "rep_vs_model": "rep says 65%, model says 47%",
-    "input_tokens": 1121,
-    "output_tokens": 111
+    "material_key": "1b799bde58e67019",
+    "situation": "This deal is in Demo for $267,700, and the model's win probability is 38%.",
+    "why": "10 buyer responses in the last 30 days (last one 0 days ago), 9 meetings held raises the win probability and 15 activities in the last 30 days (last one 0 days ago) lowers it, but the deal is stuck in Demo for 51 days.",
+    "action": "Unstick the deal by addressing that it has been stuck in Demo for 51 days, and agree a concrete next step or bring in a senior sponsor.",
+    "rep_vs_model": "rep says 45%, model says 36%",
+    "input_tokens": 1149,
+    "output_tokens": 136
   },
   {
     "deal_id": 1502,
@@ -125,22 +112,22 @@
     "situation": "This deal is in Demo for $154,400, and the model's win probability is 77%.",
     "why": "4 buyer responses in the last 30 days, with the last one 0 days ago, raises the win probability and new business from a unknown lead raises it.",
     "action": "Keep momentum: on track; book the next meeting.",
-    "rep_vs_model": "rep says 45%, model says 78%",
+    "rep_vs_model": "rep says 45%, model says 76%",
     "input_tokens": 1113,
     "output_tokens": 86
   },
   {
-    "deal_id": 1339,
-    "deal_name": "Johnston-Little - Enterprise",
-    "generated_on": "2026-12-11",
+    "deal_id": 1327,
+    "deal_name": "Rodriguez and Sons - Enterprise",
+    "generated_on": "2026-12-12",
     "model": "gemini-3.5-flash-lite",
-    "material_key": "8635643cbb4a026d",
-    "situation": "This deal is in Demo for $138,300, and the model's win probability is 54%.",
-    "why": "Software industry, Mid-Market company in North America raises the win probability and 3 buyer responses in the last 30 days (last one 2 days ago), 3 meetings held raises it, but the expected close date has passed.",
-    "action": "Reset the overdue close date: the expected close date has passed and you need to agree a realistic new date with the buyer.",
-    "rep_vs_model": "rep says 45%, model says 54%",
-    "input_tokens": 1125,
-    "output_tokens": 123
+    "material_key": "be16433c8c732573",
+    "situation": "This deal is in Proposal for $217,500, and the model's win probability is 42%.",
+    "why": "Being in the Proposal stage raises the win probability and new business from a outbound lead lowers it.",
+    "action": "Strengthen the deal: the rep is 23 points above the model, so confirm the champion, budget and decision process.",
+    "rep_vs_model": "rep says 65%, model says 42%",
+    "input_tokens": 1106,
+    "output_tokens": 94
   },
   {
     "deal_id": 1393,
@@ -156,6 +143,19 @@
     "output_tokens": 102
   },
   {
+    "deal_id": 1339,
+    "deal_name": "Johnston-Little - Enterprise",
+    "generated_on": "2026-12-12",
+    "model": "gemini-3.5-flash-lite",
+    "material_key": "2c736aa3db1178ed",
+    "situation": "This deal is in Demo for $138,300, and the model's win probability is 48%.",
+    "why": "Software industry, Mid-Market company in North America raises the win probability and new business from a referral lead raises it, but the close date has passed.",
+    "action": "Reset the overdue close date: the expected close date has passed, so agree a realistic new date with the buyer.",
+    "rep_vs_model": "rep says 45%, model says 48%",
+    "input_tokens": 1109,
+    "output_tokens": 95
+  },
+  {
     "deal_id": 1218,
     "deal_name": "Phillips, Burns and Weaver - Enterprise",
     "generated_on": "2026-12-11",
@@ -164,35 +164,9 @@
     "situation": "This deal is in Demo for $219,200, and the model's win probability is 32%.",
     "why": "The owner has won 30 of 60 closed deals raises the win probability and 4 buyer responses in the last 30 days (last one 2 days ago), 6 meetings held raises it, but the deal is stuck in Demo for 32 days.",
     "action": "Unstick the deal: it has been stuck in Demo for 32 days, so agree a concrete next step or bring in a senior sponsor.",
-    "rep_vs_model": "rep says 50%, model says 32%",
+    "rep_vs_model": "rep says 50%, model says 31%",
     "input_tokens": 1150,
     "output_tokens": 136
-  },
-  {
-    "deal_id": 1277,
-    "deal_name": "Ryan, Adams and Allen - Enterprise",
-    "generated_on": "2026-12-11",
-    "model": "gemini-3.5-flash-lite",
-    "material_key": "f21595bdd95bea37",
-    "situation": "This deal is in Negotiation for $96,900, and the model's win probability is 65%.",
-    "why": "Being in the Negotiation stage raises the win probability and the close date moved 2 times, expected to close in 18 days lowers it, but the close date has slipped 2 times and the rep's forecast is 20 points above the model.",
-    "action": "Agree a close plan with the buyer: the close date moved 2 times; agree the remaining steps and dates in writing.",
-    "rep_vs_model": "rep says 85%, model says 65%",
-    "input_tokens": 1117,
-    "output_tokens": 126
-  },
-  {
-    "deal_id": 1301,
-    "deal_name": "Obrien and Sons - Enterprise",
-    "generated_on": "2026-12-09",
-    "model": "gemini-3.5-flash-lite",
-    "material_key": "8f836fb62b5c6704",
-    "situation": "This deal is in Negotiation for $102,100, and the model's win probability is 93%.",
-    "why": "Being in the Negotiation stage raises the win probability and 10 buyer responses in the last 30 days, last one 8 days ago, 8 meetings held raises it.",
-    "action": "Keep momentum on track and book the next meeting.",
-    "rep_vs_model": "rep says 85%, model says 89%",
-    "input_tokens": 1112,
-    "output_tokens": 97
   },
   {
     "deal_id": 1330,
@@ -208,6 +182,19 @@
     "output_tokens": 87
   },
   {
+    "deal_id": 1301,
+    "deal_name": "Obrien and Sons - Enterprise",
+    "generated_on": "2026-12-09",
+    "model": "gemini-3.5-flash-lite",
+    "material_key": "8f836fb62b5c6704",
+    "situation": "This deal is in Negotiation for $102,100, and the model's win probability is 93%.",
+    "why": "Being in the Negotiation stage raises the win probability and 10 buyer responses in the last 30 days, last one 8 days ago, 8 meetings held raises it.",
+    "action": "Keep momentum on track and book the next meeting.",
+    "rep_vs_model": "rep says 85%, model says 87%",
+    "input_tokens": 1112,
+    "output_tokens": 97
+  },
+  {
     "deal_id": 1386,
     "deal_name": "Shepherd-Kerr - Enterprise",
     "generated_on": "2026-12-10",
@@ -216,9 +203,22 @@
     "situation": "This deal is in Demo for $150,700, and the model's win probability is 47%.",
     "why": "7 buyer responses in the last 30 days (last one 0 days ago), 3 meetings held raises the win probability and 18 activities in the last 30 days (last one 0 days ago) lowers it.",
     "action": "Strengthen the deal: only 47% model win probability; confirm the champion, budget and decision process.",
-    "rep_vs_model": "rep says 50%, model says 47%",
+    "rep_vs_model": "rep says 50%, model says 46%",
     "input_tokens": 1136,
     "output_tokens": 121
+  },
+  {
+    "deal_id": 1277,
+    "deal_name": "Ryan, Adams and Allen - Enterprise",
+    "generated_on": "2026-12-12",
+    "model": "gemini-3.5-flash-lite",
+    "material_key": "9fadb32f24df3a78",
+    "situation": "This deal is in Negotiation for $96,900, and the model's win probability is 59%.",
+    "why": "Being in the Negotiation stage raises the win probability and the close date moved 2 times, expected to close in 17 days lowers it, but the close date has slipped 2 times and the rep's forecast is 26 points above the model.",
+    "action": "Agree a close plan with the buyer because the close date moved 2 times; agree the remaining steps and dates in writing.",
+    "rep_vs_model": "rep says 85%, model says 59%",
+    "input_tokens": 1117,
+    "output_tokens": 118
   },
   {
     "deal_id": 1381,
@@ -229,34 +229,34 @@
     "situation": "This deal is in Proposal for $98,400, and the model's win probability is 82%.",
     "why": "10 buyer responses in the last 30 days, last one 2 days ago, and 7 meetings held raises the win probability, and being in the Proposal stage raises it.",
     "action": "Keep momentum on track and book the next meeting.",
-    "rep_vs_model": "rep says 65%, model says 82%",
+    "rep_vs_model": "rep says 65%, model says 78%",
     "input_tokens": 1112,
     "output_tokens": 88
   },
   {
     "deal_id": 1415,
     "deal_name": "Jones Ltd - Enterprise",
-    "generated_on": "2026-12-11",
+    "generated_on": "2026-12-12",
     "model": "gemini-3.5-flash-lite",
-    "material_key": "0ce08860cede31d3",
-    "situation": "This deal is in Demo for $211,400, and the model's win probability is 27%.",
+    "material_key": "1a5413ad794a69e9",
+    "situation": "This deal is in Demo for $211,400, and the model's win probability is 25%.",
     "why": "New business from a outbound lead lowers the win probability and Software industry, Mid-Market company in LATAM raises it.",
-    "action": "Strengthen the deal: confirm the champion, budget and decision process because the rep is 18 points above the model.",
-    "rep_vs_model": "rep says 45%, model says 27%",
+    "action": "Strengthen the deal because the rep is 20 points above the model; confirm the champion, budget and decision process.",
+    "rep_vs_model": "rep says 45%, model says 25%",
     "input_tokens": 1112,
     "output_tokens": 90
   },
   {
     "deal_id": 1554,
     "deal_name": "Harper-Ramos - Enterprise",
-    "generated_on": "2026-12-11",
+    "generated_on": "2026-12-12",
     "model": "gemini-3.5-flash-lite",
-    "material_key": "6e5ee80a1c2ec24b",
-    "situation": "This deal is in Qualified, and the model's win probability is 48%.",
-    "why": "New business from a unknown lead raises the win probability and 2 activities in the last 30 days (last one 0 days ago) raises it.",
+    "material_key": "46d0dc5c66325ce2",
+    "situation": "This deal is in Qualified, and the model's win probability is 43%.",
+    "why": "New business from a unknown lead raises the win probability and 2 activities in the last 30 days (last one 1 day ago) raises it.",
     "action": "Qualify the opportunity: early stage; confirm budget, decision maker and timeline to move it forward.",
-    "rep_vs_model": "rep says 25%, model says 48%",
+    "rep_vs_model": "rep says 25%, model says 43%",
     "input_tokens": 1108,
-    "output_tokens": 92
+    "output_tokens": 84
   }
 ]
